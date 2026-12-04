@@ -10,6 +10,7 @@
   <a href="https://huggingface.co/datasets/sun1245/SciPIvot"><img src="https://img.shields.io/badge/project%20records-Hugging%20Face-ffcc4d?style=for-the-badge" alt="Project records on Hugging Face"></a>
   <a href="https://github.com/AutoResearch-Factory/SciPIvot/tree/main/data"><img src="https://img.shields.io/badge/questions-248%20cases-a67c13?style=for-the-badge" alt="248 cases"></a>
   <img src="https://img.shields.io/badge/license-CC%20BY%204.0-lightgrey?style=for-the-badge" alt="CC BY 4.0">
+  <a href="https://github.com/NipunaRanasinghe/awesome-ai-agents"><img src="https://img.shields.io/badge/Featured_in-Awesome_AI_Agents-2ea44f?style=for-the-badge" alt="Featured in Awesome AI Agents"></a>
 </p>
 <p align="center">
   &#128279; <a href="https://autoresearch-factory.github.io/SciPIvot/">Landing page</a> &#183;
